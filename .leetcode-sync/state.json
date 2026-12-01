@@ -1,5 +1,5 @@
 {
-  "last_submission_id": 2202943067,
+  "last_submission_id": 2206825891,
   "problems": {
     "1": {
       "description": "You are given an array of integers `nums` and an integer `target`, return *indices of the two numbers such that they add up to `target`*.\n\nYou may assume that each input would have ***exactly* one solution**, and you may not use the *same* element twice.\n\nYou can return the answer in any order.\n\n**Example 1:**\n\n**Input:** `nums = [2,7,11,15], target = 9`\n\n**Output:** `[0,1]`\n\n**Explanation:**\n\nThe sum of `nums[0]` and `nums[1]` is `2 + 7 = 9`, which equals the target. Therefore, the indices `[0, 1]` are returned.\n\n**Example 2:**\n\n**Input:** `nums = [3,2,4], target = 6`\n\n**Output:** `[1,2]`\n\n**Explanation:**\n\nThe sum of `nums[1]` and `nums[2]` is `2 + 4 = 6`, which equals the target. Therefore, the indices `[1, 2]` are returned.\n\n**Example 3:**\n\n**Input:** `nums = [3,3], target = 6`\n\n**Output:** `[0,1]`\n\n**Explanation:**\n\nThe sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Therefore, the indices `[0, 1]` are returned.\n\n**Constraints:**\n\n- `2 <= nums.length <= 10^4`\n- `-10^9 <= nums[i] <= 10^9`\n- `-10^9 <= target <= 10^9`\n- **Only one valid answer exists.**\n\n **Follow-up: **Can you come up with an algorithm that is less than `O(n^2)` time complexity?",
@@ -226,6 +226,19 @@
       "topics": [
         "Two Pointers",
         "String"
+      ]
+    },
+    "18": {
+      "description": "Given an array `nums` of `n` integers, return *an array of all the **unique** quadruplets* `[nums[a], nums[b], nums[c], nums[d]]` such that:\n\n- `0 <= a, b, c, d < n`\n- `a`, `b`, `c`, and `d` are **distinct**.\n- `nums[a] + nums[b] + nums[c] + nums[d] == target`\n\nYou may return the answer in **any order**.\n\n**Example 1:**\n\n```text\n\nInput: nums = [1,0,-1,0,-2,2], target = 0\nOutput: [[-2,-1,1,2],[-2,0,0,2],[-1,0,0,1]]\n\n```\n\n**Example 2:**\n\n```text\n\nInput: nums = [2,2,2,2,2], target = 8\nOutput: [[2,2,2,2]]\n\n```\n\n**Constraints:**\n\n- `1 <= nums.length <= 200`\n- `-10^9 <= nums[i] <= 10^9`\n- `-10^9 <= target <= 10^9`",
+      "difficulty": "Medium",
+      "first_solved": "2026-11-29",
+      "id": 18,
+      "slug": "4sum",
+      "title": "4Sum",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Sorting"
       ]
     },
     "2": {
@@ -646,6 +659,7 @@
   "slugs": {
     "3sum": "15",
     "3sum-closest": "16",
+    "4sum": "18",
     "add-two-numbers": "2",
     "asteroid-collision": "735",
     "best-time-to-buy-and-sell-stock-ii": "122",
