@@ -29,7 +29,7 @@ My LeetCode practice in Java. Every problem has its own folder with a `README`, 
 
 | Easy | Medium | Hard | Total |
 | :---: | :---: | :---: | :---: |
-| 27 | 24 | 2 | 53 |
+| 27 | 25 | 2 | 54 |
 
 
 ## Easy (27)
@@ -64,11 +64,12 @@ My LeetCode practice in Java. Every problem has its own folder with a `README`, 
 | 2243 | [Calculate Digit Sum of a String](Easy/2243.CalculateDigitSumOfAString) | String, Simulation | [Java](Easy/2243.CalculateDigitSumOfAString/Solution.java) | 2026-11-16 |
 | 4111 | [Count Consistent Subarrays I](Easy/4111.CountConsistentSubarraysI) | - | [Java](Easy/4111.CountConsistentSubarraysI/Solution.java) | 2026-11-15 |
 
-## Medium (24)
+## Medium (25)
 
 | # | Title | Topics | Solution | First solved |
 | ---: | --- | --- | :---: | :---: |
 | 2 | [Add Two Numbers](Medium/2.AddTwoNumbers) | Linked List, Math, Recursion | [Java](Medium/2.AddTwoNumbers/Solution.java) | 2026-10-31 |
+| 7 | [Reverse Integer](Medium/7.ReverseInteger) | Math | [Java](Medium/7.ReverseInteger/Solution.java) | 2026-12-05 |
 | 11 | [Container With Most Water](Medium/11.ContainerWithMostWater) | Array, Two Pointers, Greedy | [Java](Medium/11.ContainerWithMostWater/Solution.java) | 2026-11-02 |
 | 15 | [3Sum](Medium/15.3Sum) | Array, Two Pointers, Sorting | [Java](Medium/15.3Sum/Solution.java) | 2026-11-11 |
 | 16 | [3Sum Closest](Medium/16.3SumClosest) | Array, Two Pointers, Sorting | [Java](Medium/16.3SumClosest/Solution.java) | 2026-11-19 |
